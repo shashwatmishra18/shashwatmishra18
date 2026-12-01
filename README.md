@@ -29,6 +29,11 @@ A full-stack application for managing property maintenance across Tenant, Manage
 
 [Repository](https://github.com/24f2003970/FixNest) · [Live App](https://fixnest.up.railway.app)
 
+## Selected Open-Source Contributions
+
+- **Open Library:** [#13996](https://github.com/internetarchive/openlibrary/pull/13996) fixes request-scoped site access for lists and series in FastAPI workers. [#14000](https://github.com/internetarchive/openlibrary/pull/14000) keeps render deduplication within a request without sharing it across requests.
+- **Eventyay:** [#6801](https://github.com/fossasia/eventyay/pull/6801) improves keyboard navigation and focus handling in schedule editor confirmation dialogs.
+
 ## Currently Focused On
 
 - Practicing Data Structures & Algorithms and problem solving.
