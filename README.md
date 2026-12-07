@@ -25,9 +25,9 @@ A full-stack application for managing property maintenance across Tenant, Manage
 
 - Secure authentication, property and unit management, and technician invitation and onboarding.
 - Workflow notifications and private file attachments with role-based access.
-- Built with Next.js, PostgreSQL, and Prisma; deployed to production on Railway, with automated tests and CI.
+- Built with Next.js, PostgreSQL, and Prisma, with automated tests and CI. The tenant and manager workflows were verified on Railway in October 2026.
 
-[Repository](https://github.com/24f2003970/FixNest) · [Live App](https://fixnest.up.railway.app)
+[Repository](https://github.com/shashwatmishra18/FixNest) · [Verified workflow (Oct 2026)](https://github.com/shashwatmishra18/FixNest/blob/main/RAILWAY-VERIFICATION.md#live-acceptance-results)
 
 ## Selected Open-Source Contributions
 
