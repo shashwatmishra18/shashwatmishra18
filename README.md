@@ -6,13 +6,13 @@ I build Python and TypeScript applications and contribute fixes to open-source p
 
 [**RESQ-AI**](https://github.com/shashwatmishra18/RESQ-AI) is a local simulator for studying flood scenarios and route planning. I maintain the code, tests and setup guide. I also merged a [contributor's navigation changes](https://github.com/shashwatmishra18/RESQ-AI/pull/17) that separate planning from mission tracking.
 
-One case I use to check the planner is simple. Close every road in the simulated city. Even with ten affected buildings, the planner should propose zero assignments and explain why. [Reproduce the case](https://github.com/shashwatmishra18/RESQ-AI/blob/main/docs/DEMO_B_UNREACHABLE_ROUTES.md) · [See the evaluation](https://github.com/shashwatmishra18/RESQ-AI/blob/main/docs/SCIENTIFIC_EVALUATION.md) · [Check CI](https://github.com/shashwatmishra18/RESQ-AI/actions)
+One case I use to check the planner is simple. Close every road in the simulated city. Even with ten affected buildings, the planner should propose zero assignments and explain why. [Try the interactive replay](https://shashwatmishra18.github.io/RESQ-AI/) · [Reproduce the case](https://github.com/shashwatmishra18/RESQ-AI/blob/main/docs/DEMO_B_UNREACHABLE_ROUTES.md) · [See the evaluation](https://github.com/shashwatmishra18/RESQ-AI/blob/main/docs/SCIENTIFIC_EVALUATION.md) · [Check CI](https://github.com/shashwatmishra18/RESQ-AI/actions)
 
 The scenarios are synthetic and intended for learning and testing. [Report how the demo went](https://github.com/shashwatmishra18/RESQ-AI/issues/18)
 
 [**FixNest**](https://github.com/shashwatmishra18/FixNest) tracks a repair from the tenant’s initial report to the technician’s final update. I built it with Next.js, PostgreSQL and Prisma. The integration tests follow the same ticket across roles, including simultaneous attempts to assign it.
 
-[Ticket workflow tests](https://github.com/shashwatmishra18/FixNest/blob/main/scripts/integration.cjs) · [Verification history](https://github.com/shashwatmishra18/FixNest/actions/workflows/verify.yml) · [Try the three roles](https://github.com/shashwatmishra18/FixNest/issues/1)
+[Try the browser demo](https://shashwatmishra18.github.io/FixNest/) · [Ticket workflow tests](https://github.com/shashwatmishra18/FixNest/blob/main/scripts/integration.cjs) · [Verification history](https://github.com/shashwatmishra18/FixNest/actions/workflows/verify.yml) · [Share feedback](https://github.com/shashwatmishra18/FixNest/issues/1)
 
 ## Selected contributions
 
