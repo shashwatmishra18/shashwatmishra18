@@ -4,13 +4,17 @@ I build Python and TypeScript applications and contribute fixes to open-source p
 
 ## Projects I maintain
 
-[**RESQ-AI**](https://github.com/shashwatmishra18/RESQ-AI) is a local simulator for studying flood scenarios and route planning. I maintain the code, tests and setup guide. I also merged a [contributor's navigation changes](https://github.com/shashwatmishra18/RESQ-AI/pull/17) that separate planning from mission tracking.
+[**RESQ-AI**](https://github.com/shashwatmishra18/RESQ-AI) simulates flooding and rescue routes in a fictional city. I maintain the [setup and tests for Windows, Linux and macOS](https://github.com/shashwatmishra18/RESQ-AI/issues/20) and merged a [contributor's navigation changes](https://github.com/shashwatmishra18/RESQ-AI/pull/17) that separate planning from mission tracking.
 
-One case I use to check the planner is simple. Close every road in the simulated city. Even with ten affected buildings, the planner should propose zero assignments and explain why. [Try the interactive replay](https://shashwatmishra18.github.io/RESQ-AI/) · [Reproduce the case](https://github.com/shashwatmishra18/RESQ-AI/blob/main/docs/DEMO_B_UNREACHABLE_ROUTES.md) · [See the evaluation](https://github.com/shashwatmishra18/RESQ-AI/blob/main/docs/SCIENTIFIC_EVALUATION.md) · [Check CI](https://github.com/shashwatmishra18/RESQ-AI/actions)
+Why does the planner check twelve destinations when only ten buildings are flooded? The model predicts exposure at two more. Following [feedback on the replay](https://github.com/shashwatmishra18/RESQ-AI/issues/21), I [separated those counts](https://github.com/shashwatmishra18/RESQ-AI/pull/22) and explained why closing every road leaves zero assignments.
+
+[Try the interactive replay](https://shashwatmishra18.github.io/RESQ-AI/) · [Reproduce the case](https://github.com/shashwatmishra18/RESQ-AI/blob/main/docs/DEMO_B_UNREACHABLE_ROUTES.md) · [See the evaluation](https://github.com/shashwatmishra18/RESQ-AI/blob/main/docs/SCIENTIFIC_EVALUATION.md) · [Check CI](https://github.com/shashwatmishra18/RESQ-AI/actions)
 
 The scenarios are synthetic and intended for learning and testing. [Report how the demo went](https://github.com/shashwatmishra18/RESQ-AI/issues/18)
 
-[**FixNest**](https://github.com/shashwatmishra18/FixNest) tracks a repair from the tenant’s initial report to the technician’s final update. I built it with Next.js, PostgreSQL and Prisma. The integration tests follow the same ticket across roles, including simultaneous attempts to assign it.
+[**FixNest**](https://github.com/shashwatmishra18/FixNest) tracks a repair from the tenant’s initial report to the technician’s final update. I built it with Next.js, PostgreSQL and Prisma.
+
+After a [workflow review](https://github.com/shashwatmishra18/FixNest/issues/3), I [added a timestamped repair timeline](https://github.com/shashwatmishra18/FixNest/pull/5) with a next step for each role. A [three-session browser test](https://github.com/shashwatmishra18/FixNest/pull/6) follows the same repair through completion and checks that reopening it removes the previous technician’s access.
 
 [Try the browser demo](https://shashwatmishra18.github.io/FixNest/) · [Ticket workflow tests](https://github.com/shashwatmishra18/FixNest/blob/main/scripts/integration.cjs) · [Verification history](https://github.com/shashwatmishra18/FixNest/actions/workflows/verify.yml) · [Share feedback](https://github.com/shashwatmishra18/FixNest/issues/1)
 
@@ -20,6 +24,7 @@ The scenarios are synthetic and intended for learning and testing. [Report how t
 | --- | --- | --- |
 | Internet Archive · Open Library | Kept template deduplication local to each FastAPI request and fixed how list and series handlers access the current site. | [#14000](https://github.com/internetarchive/openlibrary/pull/14000) · [#13996](https://github.com/internetarchive/openlibrary/pull/13996) |
 | Sphinx · sphinxcontrib-spelling | Restored spelling checks on older document trees and removed assumptions about which words a local dictionary accepts. | [#243](https://github.com/sphinx-contrib/spelling/pull/243) in [8.0.3](https://github.com/sphinx-contrib/spelling/releases/tag/8.0.3) · [#265](https://github.com/sphinx-contrib/spelling/pull/265) in [9.0.0](https://github.com/sphinx-contrib/spelling/releases/tag/9.0.0) |
+| PDM · pdm-backend | Documented where a wheel build writes the version file and why a local install can skip that step. | [#320](https://github.com/pdm-project/pdm-backend/pull/320) |
 | Mesa | Fixed the initial heading of boids in a visualization and added a regression test for the first frame. | [#4322](https://github.com/mesa/mesa/pull/4322) in [v3.5.5](https://github.com/mesa/mesa/releases/tag/v3.5.5) |
 | FOSSASIA · Eventyay | Added Escape handling and focus restoration to schedule dialogs. Separately, I checked an Orders layout change at six viewport widths using a local Chromium fixture. | [#6801](https://github.com/fossasia/eventyay/pull/6801) · [Review on #8285](https://github.com/fossasia/eventyay/pull/8285#discussion_r4898516482) |
 
