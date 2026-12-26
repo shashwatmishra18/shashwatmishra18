@@ -22,7 +22,7 @@ After a [workflow review](https://github.com/shashwatmishra18/FixNest/issues/3),
 
 | Project | What changed | Where it landed |
 | --- | --- | --- |
-| Internet Archive · Open Library | Kept template deduplication local to each FastAPI request and fixed how list and series handlers access the current site. | [#14000](https://github.com/internetarchive/openlibrary/pull/14000) · [#13996](https://github.com/internetarchive/openlibrary/pull/13996) |
+| Internet Archive · Open Library | Kept template deduplication local to each FastAPI request and fixed how list and series handlers access the current site. | [#14000](https://github.com/internetarchive/openlibrary/pull/14000) · [#13996](https://github.com/internetarchive/openlibrary/pull/13996) · [27 Oct 2026 deployment](https://github.com/internetarchive/openlibrary/releases/tag/deploy-2026-10-27-at-20-59) |
 | Sphinx · sphinxcontrib-spelling | Restored spelling checks on older document trees and removed assumptions about which words a local dictionary accepts. | [#243](https://github.com/sphinx-contrib/spelling/pull/243) in [8.0.3](https://github.com/sphinx-contrib/spelling/releases/tag/8.0.3) · [#265](https://github.com/sphinx-contrib/spelling/pull/265) in [9.0.0](https://github.com/sphinx-contrib/spelling/releases/tag/9.0.0) |
 | PDM · pdm-backend | Documented where a wheel build writes the version file and why a local install can skip that step. | [#320](https://github.com/pdm-project/pdm-backend/pull/320) |
 | Mesa | Fixed the initial heading of boids in a visualization and added a regression test for the first frame. | [#4322](https://github.com/mesa/mesa/pull/4322) in [v3.5.5](https://github.com/mesa/mesa/releases/tag/v3.5.5) |
